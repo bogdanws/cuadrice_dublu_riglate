@@ -38,13 +38,13 @@
 - Interactive visualization showing ruling lines
 - Mathematical significance
 
-**2.2 Hyperboloid of One Sheet (`/mathematics/hyperboloid`)**
+**2.2 Hyperboloid of One Sheet (`/mathematics#hyperboloid`)**
 - Canonical equation: $\frac{x^2}{a^2} + \frac{y^2}{b^2} - \frac{z^2}{c^2} = 1$
 - Interactive 3D model with adjustable parameters
 - Properties and ruling families
 - Tangent plane visualization
 
-**2.3 Hyperbolic Paraboloid (`/mathematics/paraboloid`)**
+**2.3 Hyperbolic Paraboloid (`/mathematics#paraboloid`)**
 - Equation: $\frac{x^2}{a^2} - \frac{y^2}{b^2} = z$
 - "Saddle shape" visualization
 - Cross-sections and ruling lines
