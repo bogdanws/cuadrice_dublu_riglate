@@ -54,11 +54,36 @@ html {
 
 /* KaTeX styling improvements */
 .katex {
-  font-size: 1.1em;
+  font-size: 1.3em !important;
+  color: #1f2937 !important;
 }
 
 .katex-display {
-  margin: 1rem 0;
+  margin: 1.5rem 0;
+  font-size: 1.4em !important;
+}
+
+.katex .base {
+  color: #1f2937 !important;
+}
+
+.katex .mord,
+.katex .mbin,
+.katex .mrel,
+.katex .mopen,
+.katex .mclose,
+.katex .mpunct {
+  color: #1f2937 !important;
+}
+
+/* Ensure fractions are readable */
+.katex .frac-line {
+  border-bottom-color: #1f2937 !important;
+}
+
+/* Make sure all math symbols are dark */
+.katex * {
+  color: #1f2937 !important;
 }
 
 /* Custom gradient text */

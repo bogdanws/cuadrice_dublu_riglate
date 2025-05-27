@@ -130,7 +130,7 @@ export default function HomePage() {
                 și structuri înalte pentru eficiența sa structurală.
               </p>
               <EquationDisplay
-                equation="\\frac{x^2}{a^2} + \\frac{y^2}{b^2} - \\frac{z^2}{c^2} = 1"
+                equation="\frac{x^2}{a^2} + \frac{y^2}{b^2} - \frac{z^2}{c^2} = 1"
                 displayMode={true}
                 label="Ecuația canonică a hiperboloidului cu o pânză"
               />
@@ -161,7 +161,7 @@ export default function HomePage() {
                 datorită formei sale distinctive și proprietăților structurale.
               </p>
               <EquationDisplay
-                equation="\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = z"
+                equation="\frac{x^2}{a^2} - \frac{y^2}{b^2} = z"
                 displayMode={true}
                 label="Ecuația paraboloidului hiperbolic"
               />

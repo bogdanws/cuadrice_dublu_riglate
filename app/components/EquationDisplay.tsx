@@ -18,13 +18,22 @@ export default function EquationDisplay({
 }: EquationDisplayProps) {
   if (displayMode) {
     return (
-      <div className={`my-6 ${className}`}>
+      <div className={`my-8 ${className}`}>
         {label && (
-          <p className="text-sm text-gray-600 mb-2 font-medium">{label}</p>
+          <p className="text-sm text-gray-700 mb-3 font-semibold">{label}</p>
         )}
-        <div className="bg-white p-6 rounded-lg border border-gray-200 shadow-sm overflow-x-auto">
+        <div className="bg-gray-50 border-2 border-gray-200 p-8 rounded-xl shadow-sm overflow-x-auto">
           <div className="flex justify-center">
-            <BlockMath math={equation} />
+            <div className="text-xl">
+              <BlockMath 
+                math={equation}
+                errorColor="#dc2626"
+                renderError={(error) => {
+                  console.error('KaTeX Error:', error)
+                  return <span className="text-red-600">Eroare LaTeX: {error.message}</span>
+                }}
+              />
+            </div>
           </div>
         </div>
       </div>
@@ -33,7 +42,16 @@ export default function EquationDisplay({
 
   return (
     <span className={`inline-block ${className}`}>
-      <InlineMath math={equation} />
+      <span className="text-lg">
+        <InlineMath 
+          math={equation}
+          errorColor="#dc2626"
+          renderError={(error) => {
+            console.error('KaTeX Error:', error)
+            return <span className="text-red-600">Eroare LaTeX: {error.message}</span>
+          }}
+        />
+      </span>
     </span>
   )
 } 
