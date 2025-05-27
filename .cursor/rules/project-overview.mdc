@@ -1,0 +1,45 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+# Project Overview: Doubly Ruled Quadric Surfaces in Architecture
+
+## Project Purpose
+This is an educational website exploring the intersection of mathematics and architecture, specifically focusing on doubly ruled quadric surfaces (hyperboloids and hyperbolic paraboloids) and their applications in modern architecture.
+**IMPORTANT: All content on the website will be in Romanian.**
+
+## Tech Stack
+- **Framework**: Next.js 15 with App Router
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS v4
+- **3D Visualization**: Three.js with @react-three/fiber
+- **Math Rendering**: KaTeX for LaTeX equations
+- **Animations**: Framer Motion
+- **Development**: Turbopack for fast dev builds
+
+## Key Files
+- [PLAN.md](mdc:PLAN.md) - Comprehensive project plan and site structure
+- [referat.md](mdc:referat.md) - Research content and references
+- [package.json](mdc:package.json) - Dependencies and scripts
+- [app/layout.tsx](mdc:app/layout.tsx) - Root layout component
+- [app/page.tsx](mdc:app/page.tsx) - Homepage component
+- [app/globals.css](mdc:app/globals.css) - Global styles with Tailwind
+
+## Project Structure (Planned)
+Based on [PLAN.md](mdc:PLAN.md), the site will have these main sections:
+- `/` - Homepage with hero section and 3D models
+- `/mathematics` - Mathematical foundations and interactive visualizations
+- `/architecture` - Structural advantages and aesthetic appeal
+- `/case-studies` - Real-world examples (Predeal Station, Sagrada Família, etc.)
+- `/architects` - Focus on Antoni Gaudí and modern architects
+- `/interactive` - 3D model explorer and design tools
+- `/resources` - Mathematical references and bibliography
+
+## Development Guidelines
+- Use TypeScript for all components
+- Implement responsive design with Tailwind CSS
+- Create interactive 3D visualizations with Three.js
+- Render mathematical equations with KaTeX
+- Follow Next.js App Router conventions
+- Optimize for performance with lazy loading and code splitting

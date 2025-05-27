@@ -1,0 +1,144 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+# Development Workflow and Best Practices
+
+## Next.js App Router Structure
+Follow the App Router conventions for this educational mathematics website:
+
+```
+app/
+├── layout.tsx                    # Root layout with navigation
+├── page.tsx                      # Homepage with hero section
+├── globals.css                   # Global styles and Tailwind
+├── mathematics/
+│   ├── layout.tsx               # Mathematics section layout
+│   ├── page.tsx                 # Mathematics overview
+│   ├── hyperboloid/
+│   │   └── page.tsx            # Hyperboloid details
+│   └── paraboloid/
+│       └── page.tsx            # Paraboloid details
+├── case-studies/
+│   ├── layout.tsx              # Case studies layout
+│   ├── page.tsx                # Case studies overview
+│   ├── predeal/
+│   │   └── page.tsx           # Predeal Railway Station
+│   ├── sagrada-familia/
+│   │   └── page.tsx           # Sagrada Família
+│   └── [slug]/
+│       └── page.tsx           # Dynamic case study pages
+├── interactive/
+│   ├── page.tsx               # Interactive tools
+│   └── components/            # Interactive components
+└── api/                       # API routes if needed
+```
+
+## Component Development Workflow
+
+### 1. Create Component Structure
+```typescript
+// Example: app/components/3d/HyperboloidViewer.tsx
+'use client'
+
+import { Canvas } from '@react-three/fiber'
+import { OrbitControls } from '@react-three/drei'
+import { Suspense } from 'react'
+
+interface HyperboloidViewerProps {
+  a?: number;
+  b?: number;
+  c?: number;
+  showRulings?: boolean;
+}
+
+export default function HyperboloidViewer({ 
+  a = 2, 
+  b = 2, 
+  c = 3, 
+  showRulings = false 
+}: HyperboloidViewerProps) {
+  return (
+    <div className="w-full h-96">
+      <Canvas>
+        <Suspense fallback={<div>Loading 3D model...</div>}>
+          {/* 3D content */}
+        </Suspense>
+        <OrbitControls />
+      </Canvas>
+    </div>
+  )
+}
+```
+
+### 2. Page Development Pattern
+```typescript
+// Example: app/mathematics/hyperboloid/page.tsx
+import { Metadata } from 'next'
+import HyperboloidViewer from '@/components/3d/HyperboloidViewer'
+import EquationDisplay from '@/components/math/EquationDisplay'
+
+export const metadata: Metadata = {
+  title: 'Hyperboloid of One Sheet | Mathematical Architecture',
+  description: 'Explore the mathematical properties and architectural applications of hyperboloids.',
+}
+
+export default function HyperboloidPage() {
+  return (
+    <div className="container mx-auto px-4 py-8">
+      <h1 className="text-4xl font-bold mb-6">Hyperboloid of One Sheet</h1>
+      
+      <EquationDisplay 
+        equation="\frac{x^2}{a^2} + \frac{y^2}{b^2} - \frac{z^2}{c^2} = 1"
+        displayMode={true}
+      />
+      
+      <HyperboloidViewer showRulings={true} />
+    </div>
+  )
+}
+```
+
+## Performance Optimization
+
+### 1. Lazy Loading
+```typescript
+// Lazy load heavy 3D components
+import dynamic from 'next/dynamic'
+
+const HyperboloidViewer = dynamic(
+  () => import('@/components/3d/HyperboloidViewer'),
+  { 
+    ssr: false,
+    loading: () => <div>Loading 3D visualization...</div>
+  }
+)
+```
+
+### 2. Image Optimization
+```typescript
+import Image from 'next/image'
+
+// Use Next.js Image component for architectural photos
+<Image
+  src="/images/predeal-station.jpg"
+  alt="Predeal Railway Station hyperbolic paraboloid roof"
+  width={800}
+  height={600}
+  priority={false}
+  placeholder="blur"
+  blurDataURL="data:image/jpeg;base64,..."
+/>
+```
+
+### 3. Code Splitting
+- Separate 3D components into their own chunks
+- Use dynamic imports for heavy mathematical libraries
+- Implement route-based code splitting automatically with App Router
+
+## Documentation
+- Document all mathematical functions and their sources
+- Maintain architectural content accuracy
+- Keep component API documentation updated
+- Reference [PLAN.md](mdc:PLAN.md) for feature development roadmap
