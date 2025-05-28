@@ -1,6 +1,7 @@
 'use client';
 import Link from 'next/link'
 import { motion } from 'framer-motion'
+import { GoArrowUpRight, GoArrowRight } from 'react-icons/go'
 
 const caseStudies = [
 	{
@@ -192,9 +193,7 @@ export default function StudiiDeCazPage() {
 
 										<div className="flex items-center text-purple-600 font-medium group-hover:text-purple-800 transition-colors">
 											<span>Explorează studiul de caz</span>
-											<svg className="w-5 h-5 ml-2 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-												<path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-											</svg>
+											<GoArrowUpRight className="w-5 h-5 ml-2" />
 										</div>
 									</div>
 								</div>
@@ -226,9 +225,7 @@ export default function StudiiDeCazPage() {
 							className="inline-flex items-center justify-center px-8 py-4 bg-white text-purple-600 font-semibold rounded-lg hover:bg-gray-100 transition-colors duration-200"
 						>
 							<span>Explorează Fundamentele Matematice</span>
-							<svg className="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-								<path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
-							</svg>
+							<GoArrowRight className="w-5 h-5 ml-2" />
 						</Link>
 						<Link
 							href="/arhitectura"
