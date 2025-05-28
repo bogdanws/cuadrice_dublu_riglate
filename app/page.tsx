@@ -134,7 +134,7 @@ export default function HomePage() {
                 label="Ecuația canonică a hiperboloidului cu o pânză"
               />
               <Link
-                href="/matematica/hiperboloid"
+                href="/matematica#hiperboloid"
                 className="inline-flex items-center text-blue-600 hover:text-blue-700 font-medium"
               >
                 Află mai multe
@@ -163,7 +163,7 @@ export default function HomePage() {
                 label="Ecuația paraboloidului hiperbolic (formă particulară)"
               />
               <Link
-                href="/matematica/paraboloid"
+                href="/matematica#paraboloid"
                 className="inline-flex items-center text-purple-600 hover:text-purple-700 font-medium"
               >
                 Află mai multe
