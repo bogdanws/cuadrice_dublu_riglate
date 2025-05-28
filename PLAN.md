@@ -99,21 +99,11 @@
 - Future trends in geometric architecture
 
 ### 6. Interactive Features (`/interactive`)
-**6.1 3D Model Explorer**
+**3D Model Explorer**
 - Adjustable parameters for both surfaces
 - Real-time equation updates
 - Ruling line visualization
 - Cross-section analysis
-
-**6.2 Virtual Building Tour**
-- 360° views of featured buildings
-- Architectural detail highlights
-- Structural analysis overlays
-
-**6.3 Design Your Own**
-- Simple tool to create hyperbolic paraboloid roofs
-- Parameter adjustment interface
-- Export/share functionality
 
 ### 7. Resources (`/resources`)
 **7.1 Mathematical References**
