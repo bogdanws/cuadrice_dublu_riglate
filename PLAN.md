@@ -63,24 +63,24 @@
 
 ### 4. Case Studies (`/case-studies`)
 **4.1 Hyperbolic Paraboloid Buildings**
-- **Predeal Railway Station, Romania** (`/case-studies/predeal`)
+- **Predeal Railway Station, Romania** (`/case-studies#predeal`)
   - Historical context (1962-1968)
   - Architects: Nicolae Mincu & Mircea Mihăilescu
   - Asymmetric hyperbolic paraboloid roof
   - Photo gallery and technical details
   
-- **Scotiabank Saddledome, Calgary** (`/case-studies/saddledome`)
+- **Scotiabank Saddledome, Calgary** (`/case-studies#saddledome`)
   - Sports arena architecture
   - Roof structure analysis
   - Engineering challenges and solutions
 
 **4.2 Hyperboloid Buildings**
-- **Kobe Port Tower, Japan** (`/case-studies/kobe-tower`)
+- **Kobe Port Tower, Japan** (`/case-studies#kobe-tower`)
   - 90-meter observation tower
   - Structural efficiency at height
   - Load-bearing analysis
   
-- **Sagrada Família, Barcelona** (`/case-studies/sagrada-familia`)
+- **Sagrada Família, Barcelona** (`/case-studies#sagrada-familia`)
   - Antoni Gaudí's innovative use
   - Hyperboloidal vaults and windows
   - Acoustic properties
