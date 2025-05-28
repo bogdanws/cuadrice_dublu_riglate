@@ -108,7 +108,7 @@ export default function HomePage() {
             </h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
               Suprafețele cuadrice dublu riglate sunt definite prin ecuații matematice elegante 
-              care generează forme cu proprietăți structurale excepționale.
+              care generează forme cu proprietăți structurale remarcabile.
             </p>
           </motion.div>
 
@@ -160,7 +160,7 @@ export default function HomePage() {
               <EquationDisplay
                 equation="\frac{x^2}{a^2} - \frac{y^2}{b^2} = z"
                 displayMode={true}
-                label="Ecuația paraboloidului hiperbolic"
+                label="Ecuația paraboloidului hiperbolic (formă particulară)"
               />
               <Link
                 href="/matematica/paraboloid"
@@ -235,7 +235,7 @@ export default function HomePage() {
                 </h3>
                 <p className="text-gray-600 mb-4">
                   Gaudí a utilizat hiperboloizi pentru a crea bolți 
-                  spectaculoase cu proprietăți acustice excepționale.
+                  spectaculoase cu proprietăți acustice deosebite.
                 </p>
                 <Link
                   href="/studii-de-caz/sagrada-familia"
@@ -260,7 +260,7 @@ export default function HomePage() {
                   Turnul Portului Kobe
                 </h3>
                 <p className="text-gray-600 mb-4">
-                  Structură hiperboloidală de 90 de metri, 
+                  Structură hiperboloidală de 108 metri înălțime, 
                   demonstrând eficiența formei la înălțimi mari.
                 </p>
                 <Link

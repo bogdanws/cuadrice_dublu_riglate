@@ -222,12 +222,17 @@ export default function MathematicsPage() {
               <EquationDisplay
                 equation="\frac{x^2}{a^2} - \frac{y^2}{b^2} = z"
                 displayMode={true}
-                label="Ecuația standard"
+                label="Ecuația standard (formă particulară)"
               />
 
               <p className="text-gray-700 mb-6 leading-relaxed">
                 Paraboloidul hiperbolic, cunoscut și ca &ldquo;șa de cal&rdquo;, este o suprafață cuadrică 
                 cu o formă caracteristică care îl face ideal pentru acoperișuri și structuri arhitecturale.
+                <br />
+                <span className="text-sm text-gray-600 italic">
+                  Nota: Ecuația prezentată reprezintă o formă particulară a paraboloidului hiperbolic, 
+                  unde coeficienții au fost normalizați pentru simplificare.
+                </span>
               </p>
 
               <div className="mb-6">
@@ -381,7 +386,15 @@ export default function MathematicsPage() {
                     label="Forma standard a paraboloidului hiperbolic"
                   />
 
-                  <p className="text-gray-700 text-sm">
+                  <div className="bg-purple-50 border-l-4 border-purple-500 p-4 rounded-r-lg mt-4">
+                    <p className="text-purple-800 text-sm">
+                      <strong>Notă:</strong> Forma generală a paraboloidului hiperbolic este 
+                      z = Ax² + By² unde A și B au semne opuse. Ecuația prezentată este o variantă 
+                      specifică unde coeficienții au fost normalizați pentru a evidenția proprietățile geometrice.
+                    </p>
+                  </div>
+
+                  <p className="text-gray-700 text-sm mt-4">
                     Această formă specifică i-a atras denumirea populară de &ldquo;șa de cal&rdquo; 
                     datorită asemănării cu o șă folosită în echitație. Punctul central al suprafeței 
                     este un punct de șa (saddle point), unde curbura este pozitivă într-o direcție 

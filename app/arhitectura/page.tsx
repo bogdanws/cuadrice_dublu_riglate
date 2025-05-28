@@ -32,8 +32,10 @@ export default function ArchitecturePage() {
           </span>
         </h1>
         <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
-          Suprafețele cuadrice dublu riglate oferă arhitecților o combinație unică de eficiență structurală, 
-          frumusețe estetică și fezabilitate constructivă, transformând conceptele matematice în realități arhitecturale spectaculoase.
+          Suprafețele cuadrice dublu riglate oferă avantaje structurale semnificative 
+          care le fac ideale pentru arhitectura modernă. Eficiența lor în distribuția 
+          încărcărilor și economiile de material le transformă în alegeri populare 
+          pentru arhitecți și ingineri.
         </p>
       </motion.div>
 
@@ -122,7 +124,7 @@ export default function ArchitecturePage() {
                 <h3 className="text-2xl font-semibold mb-4">Distribuția Forțelor</h3>
                 <p className="text-green-100 leading-relaxed mb-4">
                   Suprafețele dublu riglate permit distribuția uniformă a încărcărilor prin 
-                  intermediul generatoarelor rectilinii, creând structuri extrem de eficiente.
+                  intermediul generatoarelor rectilinii, creând structuri eficiente.
                 </p>
                 <ul className="space-y-2 text-green-100">
                   <li className="flex items-start">
@@ -140,52 +142,17 @@ export default function ArchitecturePage() {
                 </ul>
               </div>
 
-              <div>
-                <h3 className="text-2xl font-semibold mb-4">Eficiența Materialelor</h3>
-                <p className="text-green-100 leading-relaxed mb-4">
-                  Utilizarea optimă a materialelor prin exploatarea proprietăților geometrice naturale.
-                </p>
-                <div className="bg-white/10 rounded-lg p-4">
-                  <p className="text-sm text-green-100">
-                    <strong>Exemplu:</strong> Un hiperboloid poate susține aceeași încărcătură ca o structură 
-                    cilindrică folosind cu 30-40% mai puțin material.
-                  </p>
-                </div>
-              </div>
             </div>
 
             <div className="space-y-6">
               <div className="bg-white/10 rounded-xl p-6">
-                <h4 className="text-xl font-semibold mb-4">Comparație Structurală</h4>
-                <div className="space-y-4">
-                  <div className="flex justify-between items-center">
-                    <span>Rezistența la compresiune</span>
-                    <div className="flex items-center">
-                      <div className="w-24 h-2 bg-white/20 rounded-full mr-2">
-                        <div className="w-20 h-2 bg-green-300 rounded-full"></div>
-                      </div>
-                      <span className="text-sm">95%</span>
-                    </div>
-                  </div>
-                  <div className="flex justify-between items-center">
-                    <span>Eficiența materialelor</span>
-                    <div className="flex items-center">
-                      <div className="w-24 h-2 bg-white/20 rounded-full mr-2">
-                        <div className="w-22 h-2 bg-blue-300 rounded-full"></div>
-                      </div>
-                      <span className="text-sm">90%</span>
-                    </div>
-                  </div>
-                  <div className="flex justify-between items-center">
-                    <span>Ușurința construcției</span>
-                    <div className="flex items-center">
-                      <div className="w-24 h-2 bg-white/20 rounded-full mr-2">
-                        <div className="w-18 h-2 bg-purple-300 rounded-full"></div>
-                      </div>
-                      <span className="text-sm">85%</span>
-                    </div>
-                  </div>
-                </div>
+                <h4 className="text-xl font-semibold mb-4">Avantaje Structurale</h4>
+                <ul className="space-y-2 text-green-100 text-sm">
+                  <li>• Distribuție uniformă a încărcărilor</li>
+                  <li>• Construcție cu elemente standard</li>
+                  <li>• Rezistență structurală îmbunătățită</li>
+                  <li>• Forme geometrice stabile</li>
+                </ul>
               </div>
 
               <div className="bg-white/10 rounded-xl p-6">
@@ -264,8 +231,9 @@ export default function ArchitecturePage() {
 
               <div className="bg-gray-50 p-4 rounded-lg">
                 <p className="text-sm text-gray-600">
-                  <strong>Exemplu practic:</strong> Turnul Portului Kobe folosește 36 de grinzi drepte 
-                  din oțel pentru a crea structura hiperboloidală de 90 de metri înălțime.
+                  <strong>Exemplu practic:</strong> Turnul Portului Kobe are o structură 
+                  hiperboloidală de 108 metri înălțime, fiind înconjurat de 32 de elemente 
+                  din oțel roșu care simbolizează primirea navelor la mal.
                 </p>
               </div>
             </div>
@@ -321,7 +289,8 @@ export default function ArchitecturePage() {
               <div className="bg-gray-50 p-4 rounded-lg">
                 <p className="text-sm text-gray-600">
                   <strong>Exemplu practic:</strong> Gara din Predeal folosește un paraboloid hiperbolic 
-                  asimetric care acoperă o suprafață de peste 1000 m² cu grinzi drepte din beton.
+                  asimetric care acoperă un plan romboidal, demonstrând versatilitatea acestei forme 
+                  geometrice în arhitectură.
                 </p>
               </div>
             </div>
@@ -445,26 +414,24 @@ export default function ArchitecturePage() {
                   <h4 className="font-semibold text-blue-900 mb-2">Principiul Fizic</h4>
                   <p className="text-blue-800 text-sm">
                     Forțele se transmit prin generatoarele rectilinii către punctele de sprijin, 
-                    creând un sistem structural extrem de eficient.
+                    creând un sistem structural eficient.
                   </p>
                 </div>
               </div>
 
               <div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-4">Eficiența Materialelor</h3>
-                <div className="space-y-3">
-                  <div className="flex justify-between items-center p-3 bg-gray-50 rounded-lg">
-                    <span className="font-medium">Reducerea greutății</span>
-                    <span className="text-green-600 font-semibold">30-40%</span>
-                  </div>
-                  <div className="flex justify-between items-center p-3 bg-gray-50 rounded-lg">
-                    <span className="font-medium">Economie de material</span>
-                    <span className="text-green-600 font-semibold">25-35%</span>
-                  </div>
-                  <div className="flex justify-between items-center p-3 bg-gray-50 rounded-lg">
-                    <span className="font-medium">Reducerea costurilor</span>
-                    <span className="text-green-600 font-semibold">20-30%</span>
-                  </div>
+                <h3 className="text-xl font-semibold text-gray-900 mb-4">Optimizarea Structurală</h3>
+                <p className="text-gray-700 leading-relaxed mb-4">
+                  Suprafețele dublu riglate oferă posibilități de optimizare structurală prin 
+                  natura lor geometrică, permițând construcția eficientă a formelor complexe.
+                </p>
+                
+                <div className="bg-green-50 p-4 rounded-lg">
+                  <h4 className="font-semibold text-green-900 mb-2">Avantaje Generale</h4>
+                  <p className="text-green-800 text-sm">
+                    Utilizarea grinzilor drepte pentru crearea suprafețelor curbe reduce 
+                    complexitatea constructivă și facilitează procesul de fabricație.
+                  </p>
                 </div>
               </div>
             </div>
@@ -489,11 +456,11 @@ export default function ArchitecturePage() {
               </div>
 
               <div className="bg-gradient-to-r from-green-100 to-blue-100 p-6 rounded-xl">
-                <h4 className="font-semibold text-gray-900 mb-3">Studiu de Caz: Eficiența</h4>
+                <h4 className="font-semibold text-gray-900 mb-3">Studiu de Caz: Eficiența Structurală</h4>
                 <p className="text-gray-700 text-sm leading-relaxed">
-                  Analiza structurală a Turnului Portului Kobe arată că forma hiperboloidală 
-                  permite susținerea unei încărcări de 2000 de tone cu doar 1200 de tone de oțel, 
-                  comparativ cu 1800 de tone necesare pentru o structură cilindrică echivalentă.
+                  Forma hiperboloidală a Turnului Portului Kobe demonstrează cum structurile dublu riglate 
+                  permit construirea la înălțimi mari cu eficiență maximă de material, combinând stabilitatea 
+                  structurală cu estetica modernă.
                 </p>
               </div>
             </div>

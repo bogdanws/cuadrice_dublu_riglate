@@ -39,7 +39,7 @@ paraboloid hiperbolic asimetric, acoperind un plan romboidal .
 Scotiabank Saddledome, Calgary, Canada: Acoperișul acestei arene sportive, cunoscută anterior ca
 Olympic Saddledome, are forma unui paraboloid hiperbolic .
 Clădiri cu Formă de Hiperboloid cu o Pânză
-Turnul Portului Kobe, Japonia: Cu o înălțime de 90 de metri, acest turn de observație are o structură
+Turnul Portului Kobe, Japonia: Cu o înălțime de 108 metri, acest turn de observație are o structură
 distinctivă în formă de hiperboloid cu o pânză .
 Sagrada Família, Barcelona, Spania: Celebrul arhitect Antoni Gaudí a utilizat extensiv structuri
 hiperboloidale în proiectarea acestei biserici monumentale. Aceste forme se regăsesc în bolțile navei
