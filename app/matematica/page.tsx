@@ -304,15 +304,58 @@ export default function MathematicsPage() {
                 <div>
                   <h3 className="text-xl font-semibold text-gray-900 mb-4">Generatoare Rectilinii</h3>
                   <p className="text-gray-700 leading-relaxed mb-4">
-                    Hiperboloidul poate fi parametrizat pentru a evidenția cele două familii de generatoare:
+                    Generatoarele rectilinii sunt o caracteristică a hiperboloidului cu o pânză. 
+                    Pentru hiperboloidul cu ecuația canonică, această ecuație poate fi rescrisă sub forma:
                   </p>
                   
-                  <div className="bg-white p-4 rounded-lg border">
-                    <p className="text-sm text-gray-600 mb-2"><strong>Prima familie:</strong></p>
-                    <EquationDisplay
-                      equation="\begin{cases} x = a(\cos u + v \sin u) \\ y = b(\sin u - v \cos u) \\ z = cv \end{cases}"
-                      displayMode={true}
-                    />
+                  <EquationDisplay
+                    equation="\frac{x^2}{a^2} - \frac{z^2}{c^2} = 1 - \frac{y^2}{b^2}"
+                    displayMode={false}
+                  />
+                  
+                  <p className="text-gray-700 leading-relaxed mb-4">
+                    Prin factorizare, obținem:
+                  </p>
+                  
+                  <EquationDisplay
+                    equation="\left(\frac{x}{a} - \frac{z}{c}\right)\left(\frac{x}{a} + \frac{z}{c}\right) = \left(1 - \frac{y}{b}\right)\left(1 + \frac{y}{b}\right)"
+                    displayMode={false}
+                  />
+                  
+                  <p className="text-gray-700 leading-relaxed mb-4">
+                    Din această relație se definesc două familii distincte de generatoare rectilinii. 
+                    Fiecare punct de pe hiperboloidul cu o pânză este traversat de exact o dreaptă 
+                    din fiecare dintre aceste două familii.
+                  </p>
+
+                  <div className="space-y-4">
+                    <div className="bg-white p-4 rounded-lg border">
+                      <p className="text-sm text-gray-600 mb-2"><strong>Prima familie de generatoare (g₁):</strong></p>
+                      <EquationDisplay
+                        equation="\begin{cases} \frac{x}{a} - \frac{z}{c} = \lambda \left(1 - \frac{y}{b}\right) \\ \frac{x}{a} + \frac{z}{c} = \frac{1}{\lambda} \left(1 + \frac{y}{b}\right) \end{cases}"
+                        displayMode={false}
+                        className='text-sm'
+                      />
+                      <p className="text-xs text-gray-500 mt-2">unde λ este un parametru real</p>
+                    </div>
+                    
+                    <div className="bg-white p-4 rounded-lg border">
+                      <p className="text-sm text-gray-600 mb-2"><strong>A doua familie de generatoare (g₂):</strong></p>
+                      <EquationDisplay
+                        equation="\begin{cases} \frac{x}{a} - \frac{z}{c} = \mu \left(1 + \frac{y}{b}\right) \\ \frac{x}{a} + \frac{z}{c} = \frac{1}{\mu} \left(1 - \frac{y}{b}\right) \end{cases}"
+                        displayMode={false}
+                        className='text-sm'
+                      />
+                      <p className="text-xs text-gray-500 mt-2">unde μ este un parametru real</p>
+                    </div>
+                  </div>
+                  
+                  <div className="bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-lg mt-4">
+                    <p className="text-blue-800 text-sm">
+                      <strong>Proprietate importantă:</strong> Două generatoare din aceeași familie nu se intersectează, 
+                      în timp ce o generatoare dintr-o familie intersectează întotdeauna o generatoare din 
+                      cealaltă familie într-un singur punct.
+                    </p>
                   </div>
                 </div>
 
