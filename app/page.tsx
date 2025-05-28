@@ -299,12 +299,6 @@ export default function HomePage() {
               >
                 Modele Interactive
               </Link>
-              <Link
-                href="/arhitecti"
-                className="inline-flex items-center justify-center px-8 py-4 border-2 border-white text-white font-semibold rounded-lg hover:bg-white hover:text-blue-600 transition-colors duration-200"
-              >
-                Arhitecți Celebri
-              </Link>
             </div>
           </motion.div>
         </div>
