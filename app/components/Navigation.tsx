@@ -14,7 +14,6 @@ export default function Navigation() {
     { href: '/arhitectura', label: 'Arhitectură' },
     { href: '/studii-de-caz', label: 'Studii de Caz' },
     { href: '/interactiv', label: 'Interactiv' },
-    { href: '/resurse', label: 'Resurse' },
   ]
 
   return (
