@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { motion } from 'framer-motion'
 import EquationDisplay from '../components/EquationDisplay'
 import dynamic from 'next/dynamic'
+import { HiOutlineCheck, HiOutlineUsers, HiOutlineTemplate, HiOutlineChevronRight } from 'react-icons/hi'
 
 // Lazy load 3D components
 const HyperboloidViewer = dynamic(
@@ -82,7 +83,7 @@ export default function MathematicsPage() {
                   </li>
                   <li className="flex items-start">
                     <span className="w-2 h-2 bg-purple-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
-                    <span><strong>Paraboloidul hiperbolic</strong> - ideal pentru acoperișuri și structuri de tip "șa"</span>
+                    <span><strong>Paraboloidul hiperbolic</strong> - ideal pentru acoperișuri și structuri de tip &ldquo;șa&rdquo;</span>
                   </li>
                 </ul>
               </div>
@@ -105,9 +106,7 @@ export default function MathematicsPage() {
           <div className="grid md:grid-cols-3 gap-8">
             <div className="text-center">
               <div className="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
-                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 20 20">
-                  <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
+                <HiOutlineCheck className="w-8 h-8" />
               </div>
               <h3 className="font-semibold mb-2">Construcție Simplă</h3>
               <p className="text-blue-100">
@@ -117,9 +116,7 @@ export default function MathematicsPage() {
 
             <div className="text-center">
               <div className="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
-                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 20 20">
-                  <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3z" />
-                </svg>
+                <HiOutlineUsers className="w-8 h-8" />
               </div>
               <h3 className="font-semibold mb-2">Eficiență Structurală</h3>
               <p className="text-blue-100">
@@ -129,9 +126,7 @@ export default function MathematicsPage() {
 
             <div className="text-center">
               <div className="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mx-auto mb-4">
-                <svg className="w-8 h-8" fill="currentColor" viewBox="0 0 20 20">
-                  <path d="M3 4a1 1 0 011-1h12a1 1 0 011 1v2a1 1 0 01-1 1H4a1 1 0 01-1-1V4zM3 10a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H4a1 1 0 01-1-1v-6zM14 9a1 1 0 00-1 1v6a1 1 0 001 1h2a1 1 0 001-1v-6a1 1 0 00-1-1h-2z" />
-                </svg>
+                <HiOutlineTemplate className="w-8 h-8" />
               </div>
               <h3 className="font-semibold mb-2">Frumusețe Geometrică</h3>
               <p className="text-blue-100">
@@ -206,9 +201,7 @@ export default function MathematicsPage() {
                 className="inline-flex items-center px-6 py-3 bg-gradient-to-r from-blue-600 to-blue-700 text-white font-semibold rounded-lg hover:from-blue-700 hover:to-blue-800 transition-all duration-200"
               >
                 Studiază Detaliat
-                <svg className="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                </svg>
+                <HiOutlineChevronRight className="ml-2 w-4 h-4" />
               </Link>
             </div>
           </motion.div>
@@ -233,7 +226,7 @@ export default function MathematicsPage() {
               />
 
               <p className="text-gray-700 mb-6 leading-relaxed">
-                Paraboloidul hiperbolic, cunoscut și ca "șa de cal", este o suprafață cuadrică 
+                Paraboloidul hiperbolic, cunoscut și ca &ldquo;șa de cal&rdquo;, este o suprafață cuadrică 
                 cu o formă caracteristică care îl face ideal pentru acoperișuri și structuri arhitecturale.
               </p>
 
@@ -246,7 +239,7 @@ export default function MathematicsPage() {
                 <ul className="space-y-2 text-gray-700">
                   <li className="flex items-start">
                     <span className="w-2 h-2 bg-purple-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Formă de "șa de cal" cu curbură negativă</span>
+                    <span>Formă de &ldquo;șa de cal&rdquo; cu curbură negativă</span>
                   </li>
                   <li className="flex items-start">
                     <span className="w-2 h-2 bg-purple-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
@@ -264,9 +257,7 @@ export default function MathematicsPage() {
                 className="inline-flex items-center px-6 py-3 bg-gradient-to-r from-purple-600 to-purple-700 text-white font-semibold rounded-lg hover:from-purple-700 hover:to-purple-800 transition-all duration-200"
               >
                 Studiază Detaliat
-                <svg className="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                </svg>
+                <HiOutlineChevronRight className="ml-2 w-4 h-4" />
               </Link>
             </div>
           </motion.div>
@@ -390,9 +381,11 @@ export default function MathematicsPage() {
                     label="Forma standard a paraboloidului hiperbolic"
                   />
 
-                  <p className="text-gray-700 leading-relaxed mt-4">
-                    Această formă specifică i-a atras denumirea populară de "șa de cal" 
-                    datorită curbaturii negative caracteristice.
+                  <p className="text-gray-700 text-sm">
+                    Această formă specifică i-a atras denumirea populară de &ldquo;șa de cal&rdquo; 
+                    datorită asemănării cu o șă folosită în echitație. Punctul central al suprafeței 
+                    este un punct de șa (saddle point), unde curbura este pozitivă într-o direcție 
+                    și negativă în direcția perpendiculară.
                   </p>
                 </div>
 
@@ -442,8 +435,8 @@ export default function MathematicsPage() {
                 <div>
                   <h3 className="text-xl font-semibold text-gray-900 mb-4">Vizualizare Interactivă</h3>
                   <ParaboloidViewer showRulings={true} animate={true} />
-                  <p className="text-sm text-gray-600 mt-2 text-center">
-                    Modelul 3D interactiv - observă forma caracteristică de "șa de cal"
+                  <p className="text-sm text-gray-600 text-center">
+                    Modelul 3D interactiv - observă forma caracteristică de &ldquo;șa de cal&rdquo;
                   </p>
                 </div>
 

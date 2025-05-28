@@ -176,17 +176,6 @@ function Hyperboloid({ a = 2, b = 2, c = 3, showRulings = true, animate = true }
   )
 }
 
-function LoadingFallback() {
-  return (
-    <div className="flex items-center justify-center h-full">
-      <div className="text-center">
-        <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600 mx-auto mb-4"></div>
-        <p className="text-gray-600">Se încarcă modelul 3D...</p>
-      </div>
-    </div>
-  )
-}
-
 export default function HyperboloidViewer({ 
   a = 2, 
   b = 2, 
