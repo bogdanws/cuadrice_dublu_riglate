@@ -3,18 +3,6 @@
 import Link from 'next/link'
 import { motion } from 'framer-motion'
 import dynamic from 'next/dynamic'
-import { HiOutlineOfficeBuilding, HiOutlineLightBulb, HiOutlineCog, HiOutlineSun, HiOutlineHeart, HiOutlineEye, HiOutlineArrowRight } from 'react-icons/hi'
-
-// Lazy load 3D components
-const HyperboloidViewer = dynamic(
-  () => import('../components/HyperboloidViewer'),
-  { ssr: false }
-)
-
-const ParaboloidViewer = dynamic(
-  () => import('../components/ParaboloidViewer'),
-  { ssr: false }
-)
 
 export default function ArchitecturePage() {
   return (
