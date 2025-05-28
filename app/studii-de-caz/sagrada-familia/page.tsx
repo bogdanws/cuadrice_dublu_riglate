@@ -1,14 +1,9 @@
 'use client';
 import Link from 'next/link'
+import Image from 'next/image'
 import { motion } from 'framer-motion'
 import EquationDisplay from '@/app/components/EquationDisplay'
-import dynamic from 'next/dynamic'
 import { FaMapMarkerAlt, FaCalendarAlt, FaUser, FaRuler, FaArrowRight, FaArrowLeft, FaChurch, FaTools, FaInfoCircle, FaCheckCircle } from 'react-icons/fa'
-
-const HyperboloidViewer = dynamic(() => import('@/app/components/HyperboloidViewer'), {
-  ssr: false,
-  loading: () => <div className="h-96 bg-gray-200 rounded-lg flex items-center justify-center">Se încarcă modelul 3D...</div>
-})
 
 export default function SagradaFamiliaCaseStudyPage() {
   return (
@@ -84,7 +79,7 @@ export default function SagradaFamiliaCaseStudyPage() {
           </div>
         </motion.div>
 
-        {/* Interactive 3D Model */}
+        {/* Photo Gallery */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -92,19 +87,127 @@ export default function SagradaFamiliaCaseStudyPage() {
           className="bg-white rounded-2xl shadow-xl p-8 mb-12"
         >
           <h2 className="text-3xl font-bold text-gray-900 mb-6">
-            Modelul 3D - Hiperboloid cu o Pânză
+            Galerie Foto - Sagrada Família
           </h2>
           <p className="text-gray-700 mb-8 leading-relaxed">
-            Explorați forma hiperboloidală folosită extensiv în designul Sagradei Família.
-            Aceste structuri permit crearea de spații vaste și luminoase cu un suport structural optim.
+            Explorați detaliile architecturale spectaculoase ale Sagradei Família, cu structurile hiperboloidale complexe 
+            care definesc viziunea unică a lui Antoni Gaudí.
           </p>
-          <HyperboloidViewer showRulings={true} />
-          <div className="mt-6 p-4 bg-green-50 rounded-lg">
-            <h3 className="font-semibold text-green-900 mb-2">Ecuația Matematică</h3>
-            <EquationDisplay equation="\frac{x^2}{a^2} + \frac{y^2}{b^2} - \frac{z^2}{c^2} = 1" displayMode={true} />
-            <p className="text-green-800 text-sm mt-2">
-              Forma canonică a hiperboloidului cu o pânză utilizat de Gaudí
-            </p>
+          
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/sagrada-familia/nativity-facade.jpg"
+                  alt="Fațada Nașterii cu detalii hiperboloidale"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Fațada Nașterii</p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.1 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/sagrada-familia/interior-columns.jpg"
+                  alt="Coloanele hiperboloidale din interior"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Coloanele hiperboloidale</p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.2 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/sagrada-familia/vaulted-ceiling.jpg"
+                  alt="Bolțile cu forme hiperboloidale"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Bolțile hiperboloidale</p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.3 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/sagrada-familia/towers-exterior.jpg"
+                  alt="Turnurile cu structuri hiperboloidale"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Turnurile hiperboloidale</p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.4 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/sagrada-familia/passion-facade.avif"
+                  alt="Fațada Patimilor cu geometrie complexă"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Fațada Patimilor</p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.5 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/sagrada-familia/stained-glass.png"
+                  alt="Ferestrele cu vitralii și forme hiperboloidale"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Vitraliile și geometria</p>
+            </motion.div>
           </div>
         </motion.div>
 
@@ -379,10 +482,10 @@ export default function SagradaFamiliaCaseStudyPage() {
               <FaArrowRight className="w-4 h-4 ml-2" />
             </Link>
             <Link 
-              href="/arhitecti" 
-              className="inline-flex items-center px-6 py-3 bg-transparent border-2 border-white text-white rounded-full font-semibold hover:bg-white hover:text-blue-600 transition-colors"
+              href="/matematica" 
+              className="inline-flex items-center px-6 py-3 bg-transparent border-2 border-white text-white rounded-full font-semibold hover:bg-white hover:text-indigo-600 transition-colors"
             >
-              <span>Despre Antoni Gaudí</span>
+              <span>Explorează Matematica</span>
             </Link>
           </div>
         </motion.div>

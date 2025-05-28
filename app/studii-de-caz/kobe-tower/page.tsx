@@ -1,14 +1,9 @@
 'use client';
 import Link from 'next/link'
+import Image from 'next/image'
 import { motion } from 'framer-motion'
 import EquationDisplay from '@/app/components/EquationDisplay'
-import dynamic from 'next/dynamic'
-import { FaMapMarkerAlt, FaCalendarAlt, FaUser, FaRuler, FaArrowRight, FaArrowLeft, FaEye, FaShip, FaInfoCircle, FaCheckCircle, FaMountain, FaWater } from 'react-icons/fa'
-
-const HyperboloidViewer = dynamic(() => import('@/app/components/HyperboloidViewer'), {
-  ssr: false,
-  loading: () => <div className="h-96 bg-gray-200 rounded-lg flex items-center justify-center">Se încarcă modelul 3D...</div>
-})
+import { FaMapMarkerAlt, FaCalendarAlt, FaUser, FaRuler, FaArrowRight, FaArrowLeft, FaBuilding, FaTools, FaInfoCircle, FaCheckCircle } from 'react-icons/fa'
 
 export default function KobeTowerCaseStudyPage() {
   return (
@@ -84,7 +79,7 @@ export default function KobeTowerCaseStudyPage() {
           </div>
         </motion.div>
 
-        {/* Interactive 3D Model */}
+        {/* Photo Gallery */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -92,19 +87,127 @@ export default function KobeTowerCaseStudyPage() {
           className="bg-white rounded-2xl shadow-xl p-8 mb-12"
         >
           <h2 className="text-3xl font-bold text-gray-900 mb-6">
-            Modelul 3D - Hiperboloid cu o Pânză
+            Galerie Foto - Turnul Portului Kobe
           </h2>
           <p className="text-gray-700 mb-8 leading-relaxed">
-            Explorați forma hiperboloidală care definește Turnul Portului Kobe.
-            Această structură demonstrează cum matematica poate crea forme atât funcționale cât și estetice.
+            Explorați designul distinctiv al Turnului Portului Kobe, cu structura sa hiperboloidală inspirată 
+            de instrumentul tradițional japonez tsuzumi.
           </p>
-          <HyperboloidViewer showRulings={true} />
-          <div className="mt-6 p-4 bg-red-50 rounded-lg">
-            <h3 className="font-semibold text-red-900 mb-2">Ecuația Matematică</h3>
-            <EquationDisplay equation="\frac{x^2}{a^2} + \frac{y^2}{b^2} - \frac{z^2}{c^2} = 1" displayMode={true} />
-            <p className="text-red-800 text-sm mt-2">
-              Hiperboloidul cu o pânză al Turnului Kobe
-            </p>
+          
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/kobe-tower/exterior-day.jpg"
+                  alt="Turnul Portului Kobe în timpul zilei"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Vedere exterioară de zi</p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.1 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/kobe-tower/night-illuminated.jpg"
+                  alt="Turnul iluminat noaptea"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Iluminare nocturnă</p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.2 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/kobe-tower/structure-details.jpg"
+                  alt="Detalii structurale hiperboloidale"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Detalii structurale</p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.3 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/kobe-tower/port-context.jpg"
+                  alt="Turnul în contextul portului Kobe"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Context portuar</p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.4 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/kobe-tower/observation-deck.webp"
+                  alt="Platforma de observație"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Platforma de observație</p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.5 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/kobe-tower/cityscape-view.jpg"
+                  alt="Vedere asupra orașului de pe turn"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Vedere panoramică</p>
+            </motion.div>
           </div>
         </motion.div>
 
@@ -122,7 +225,7 @@ export default function KobeTowerCaseStudyPage() {
           <div className="grid md:grid-cols-2 gap-8">
             <div>
               <h3 className="text-xl font-semibold text-blue-800 mb-4 flex items-center">
-                <FaMountain className="mr-3" />
+                <FaBuilding className="mr-3" />
                 Tsuzumi - Tamburul Japonez
               </h3>
               <p className="text-gray-700 leading-relaxed mb-4">
@@ -139,7 +242,7 @@ export default function KobeTowerCaseStudyPage() {
             
             <div>
               <h3 className="text-xl font-semibold text-green-800 mb-4 flex items-center">
-                <FaShip className="mr-3" />
+                <FaTools className="mr-3" />
                 Simbolismul Portuar
               </h3>
               <p className="text-gray-700 leading-relaxed mb-4">
@@ -259,7 +362,7 @@ export default function KobeTowerCaseStudyPage() {
             <div className="grid md:grid-cols-2 gap-8">
               <div>
                 <h3 className="text-lg font-semibold text-blue-800 mb-4 flex items-center">
-                  <FaWater className="mr-3" />
+                  <FaBuilding className="mr-3" />
                   Dezvoltarea Portului
                 </h3>
                 <ul className="space-y-2 text-gray-700 text-sm">
@@ -273,7 +376,7 @@ export default function KobeTowerCaseStudyPage() {
 
               <div>
                 <h3 className="text-lg font-semibold text-green-800 mb-4 flex items-center">
-                  <FaEye className="mr-3" />
+                  <FaBuilding className="mr-3" />
                   Importanța Turistică
                 </h3>
                 <ul className="space-y-2 text-gray-700 text-sm">

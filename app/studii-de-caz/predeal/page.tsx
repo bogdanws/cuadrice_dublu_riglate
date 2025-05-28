@@ -1,13 +1,9 @@
 'use client';
 import Link from 'next/link'
+import Image from 'next/image'
 import { motion } from 'framer-motion'
 import EquationDisplay from '@/app/components/EquationDisplay'
-import dynamic from 'next/dynamic'
-
-const ParaboloidViewer = dynamic(() => import('@/app/components/ParaboloidViewer'), {
-  ssr: false,
-  loading: () => <div className="h-96 bg-gray-200 rounded-lg flex items-center justify-center">Se încarcă modelul 3D...</div>
-})
+import { useState } from 'react'
 
 export default function PredealCaseStudyPage() {
   return (
@@ -92,7 +88,7 @@ export default function PredealCaseStudyPage() {
           </div>
         </motion.div>
 
-        {/* Interactive 3D Model */}
+        {/* Photo Gallery */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -100,19 +96,127 @@ export default function PredealCaseStudyPage() {
           className="bg-white rounded-2xl shadow-xl p-8 mb-12"
         >
           <h2 className="text-3xl font-bold text-gray-900 mb-6">
-            Modelul 3D - Paraboloid Hiperbolic
+            Galerie Foto - Gara din Predeal
           </h2>
           <p className="text-gray-700 mb-8 leading-relaxed">
-            Explorați forma matematică care definește acoperișul gării din Predeal. 
-            Paraboloidul hiperbolic permite construirea unei suprafețe curbate folosind doar grinzi drepte.
+            Explorați aspectul spectaculos al gării din Predeal, cu acoperișul său distinctiv în formă de paraboloid hiperbolic.
+            Această construcție emblematică demonstrează frumusețea matematicii aplicate în arhitectură.
           </p>
-          <ParaboloidViewer showRulings={true} />
-          <div className="mt-6 p-4 bg-blue-50 rounded-lg">
-            <h3 className="font-semibold text-blue-900 mb-2">Ecuația Matematică</h3>
-            <EquationDisplay equation="\frac{x^2}{a^2} - \frac{y^2}{b^2} = z" displayMode={true} />
-            <p className="text-blue-800 text-sm mt-2">
-              Forma canonică a paraboloidului hiperbolic utilizat la Predeal
-            </p>
+          
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/predeal/exterior-main.jpg"
+                  alt="Vedere exterioară principală a gării din Predeal"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Vedere exterioară principală</p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.1 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/predeal/roof-detail.jpg"
+                  alt="Detaliu al acoperișului paraboloid hiperbolic"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Schița acoperișului</p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.2 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/predeal/interior-main.jpg"
+                  alt="Interior al gării cu structura vizibilă"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Interiorul gării</p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.3 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/predeal/structural-beams.jpg"
+                  alt="Grinzile structurale drepte ale paraboloidului"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Grinzile structurale</p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.4 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/predeal/mountain-context.jpg"
+                  alt="Gara în contextul muntos al Predealului"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Context muntos al Predealului</p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.5 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/predeal/winter-view.png"
+                  alt="Gara din Predeal iarna"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Aspectul de iarnă</p>
+            </motion.div>
           </div>
         </motion.div>
 

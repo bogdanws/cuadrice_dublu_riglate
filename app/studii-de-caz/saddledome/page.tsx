@@ -1,14 +1,9 @@
 'use client';
 import Link from 'next/link'
+import Image from 'next/image'
 import { motion } from 'framer-motion'
 import EquationDisplay from '@/app/components/EquationDisplay'
-import dynamic from 'next/dynamic'
-import { FaMapMarkerAlt, FaCalendarAlt, FaUser, FaRuler, FaArrowRight, FaArrowLeft, FaHockeyPuck, FaUsers, FaInfoCircle, FaCheckCircle, FaSnowflake, FaTrophy } from 'react-icons/fa'
-
-const ParaboloidViewer = dynamic(() => import('@/app/components/ParaboloidViewer'), {
-  ssr: false,
-  loading: () => <div className="h-96 bg-gray-200 rounded-lg flex items-center justify-center">Se încarcă modelul 3D...</div>
-})
+import { FaMapMarkerAlt, FaCalendarAlt, FaUser, FaRuler, FaArrowRight, FaArrowLeft, FaHockeyPuck, FaBuilding, FaInfoCircle, FaCheckCircle } from 'react-icons/fa'
 
 export default function SaddledomeCaseStudyPage() {
   return (
@@ -76,7 +71,7 @@ export default function SaddledomeCaseStudyPage() {
             </div>
             <div className="text-center">
               <div className="bg-orange-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-3">
-                <FaUsers className="w-8 h-8 text-orange-600" />
+                <FaBuilding className="w-8 h-8 text-orange-600" />
               </div>
               <h3 className="font-semibold text-gray-900">Capacitate</h3>
               <p className="text-gray-600">19.289 spectatori</p>
@@ -84,7 +79,7 @@ export default function SaddledomeCaseStudyPage() {
           </div>
         </motion.div>
 
-        {/* Interactive 3D Model */}
+        {/* Photo Gallery */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -92,19 +87,127 @@ export default function SaddledomeCaseStudyPage() {
           className="bg-white rounded-2xl shadow-xl p-8 mb-12"
         >
           <h2 className="text-3xl font-bold text-gray-900 mb-6">
-            Modelul 3D - Paraboloid Hiperbolic
+            Galerie Foto - Scotiabank Saddledome
           </h2>
           <p className="text-gray-700 mb-8 leading-relaxed">
-            Explorați forma paraboloidului hiperbolic care definește acoperișul iconic al Saddledome.
-            Această structură demonstrează perfect cum o suprafață riglată poate acoperi spații mari fără suport intermediar.
+            Explorați designul iconic al Saddledome-ului, cu acoperișul său distinctiv în formă de paraboloid hiperbolic
+            care a devenit simbolul orașului Calgary.
           </p>
-          <ParaboloidViewer showRulings={true} />
-          <div className="mt-6 p-4 bg-indigo-50 rounded-lg">
-            <h3 className="font-semibold text-indigo-900 mb-2">Ecuația Matematică</h3>
-            <EquationDisplay equation="\frac{x^2}{a^2} - \frac{y^2}{b^2} = z" displayMode={true} />
-            <p className="text-indigo-800 text-sm mt-2">
-              Paraboloidul hiperbolic al acoperișului Saddledome
-            </p>
+          
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/saddledome/exterior-iconic.jpg"
+                  alt="Vedere exterioară iconică a Saddledome-ului"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Aspect exterior</p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.1 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/saddledome/roof-structure.jpg"
+                  alt="Structura acoperișului paraboloid hiperbolic"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Structura acoperișului</p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.2 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/saddledome/interior-arena.avif"
+                  alt="Interior arenei în timpul unui meci"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Interiorul arenei</p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.3 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/saddledome/calgary-skyline.jpg"
+                  alt="Saddledome în skyline-ul Calgary"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Skyline-ul Calgary</p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.4 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/saddledome/construction-phase.jpg"
+                  alt="Faza de construcție a acoperișului"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Faza de construcție</p>
+            </motion.div>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.9 }}
+              whileInView={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.5, delay: 0.5 }}
+              viewport={{ once: true }}
+              className="group cursor-pointer"
+            >
+              <div className="aspect-[4/3] rounded-lg overflow-hidden shadow-lg group-hover:shadow-xl transition-all duration-300">
+                <Image
+                  src="/images/saddledome/night-lights.jpg"
+                  alt="Saddledome iluminat noaptea"
+                  width={400}
+                  height={300}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                />
+              </div>
+              <p className="text-sm text-gray-600 mt-2 text-center">Iluminare nocturnă</p>
+            </motion.div>
           </div>
         </motion.div>
 
@@ -140,7 +243,7 @@ export default function SaddledomeCaseStudyPage() {
             
             <div>
               <h3 className="text-xl font-semibold text-green-800 mb-4 flex items-center">
-                <FaSnowflake className="mr-3" />
+                <FaInfoCircle className="mr-3" />
                 Adaptarea la Clima Canadiană
               </h3>
               <p className="text-gray-700 leading-relaxed mb-4">
@@ -260,7 +363,7 @@ export default function SaddledomeCaseStudyPage() {
             <div className="grid md:grid-cols-2 gap-8">
               <div>
                 <h3 className="text-lg font-semibold text-blue-800 mb-4 flex items-center">
-                  <FaTrophy className="mr-3" />
+                  <FaInfoCircle className="mr-3" />
                   Realizări Olimpice
                 </h3>
                 <ul className="space-y-2 text-gray-700 text-sm">
