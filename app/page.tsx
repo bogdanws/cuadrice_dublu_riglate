@@ -208,11 +208,11 @@ export default function HomePage() {
                   Gara din Predeal
                 </h3>
                 <p className="text-gray-600 mb-4">
-                  În formă de paraboloid hiperbolic asimetric, 
-                  o capodoperă a arhitecturii moderniste românești.
+                  Acoperișul în formă de paraboloid hiperbolic asimetric, 
+                  o capodoperă a arhitecturii moderniste românești din anii '60.
                 </p>
                 <Link
-                  href="/studii-de-caz/gara-predeal"
+                  href="/studii-de-caz/predeal"
                   className="text-blue-600 hover:text-blue-700 font-medium"
                 >
                   Explorează →
@@ -254,7 +254,7 @@ export default function HomePage() {
               viewport={{ once: true }}
               className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
             >
-              <img src="https://www.feel-kobe.jp/kobe-yakei/assets/media/DSC03860.jpg" alt="Sagrada Família" width={500} height={300} />
+              <img src="https://www.feel-kobe.jp/kobe-yakei/assets/media/DSC03860.jpg" alt="Turnul Portului Kobe" width={500} height={300} />
               <div className="p-6">
                 <h3 className="text-xl font-bold text-gray-900 mb-2">
                   Turnul Portului Kobe

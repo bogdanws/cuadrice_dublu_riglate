@@ -18,489 +18,396 @@ const ParaboloidViewer = dynamic(
 
 export default function ArchitecturePage() {
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-      {/* Header */}
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8 }}
-        className="text-center mb-16"
-      >
-        <h1 className="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
-          <span className="bg-gradient-to-r from-green-600 to-blue-600 bg-clip-text text-transparent">
-            Aplicații în Arhitectură
-          </span>
-        </h1>
-        <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
-          Suprafețele cuadrice dublu riglate oferă avantaje structurale semnificative 
-          care le fac ideale pentru arhitectura modernă. Eficiența lor în distribuția 
-          încărcărilor și economiile de material le transformă în alegeri populare 
-          pentru arhitecți și ingineri.
-        </p>
-      </motion.div>
+    <div className="min-h-screen bg-gradient-to-br from-orange-50 to-red-100">
+      <div className="container mx-auto px-4 py-16">
+        {/* Header */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          className="text-center mb-16"
+        >
+          <div className="inline-flex items-center px-4 py-2 bg-orange-100 text-orange-800 rounded-full mb-6">
+            <span className="text-sm font-medium">Aplicații Arhitecturale</span>
+          </div>
+          <h1 className="text-5xl font-bold text-gray-900 mb-6">
+            <span className="bg-gradient-to-r from-orange-600 to-red-600 bg-clip-text text-transparent">
+              Cuadrice în Arhitectură
+            </span>
+          </h1>
+          <p className="text-xl text-gray-700 max-w-4xl mx-auto leading-relaxed">
+            Explorați cum principiile matematice ale suprafețelor dublu riglate au revolutionat 
+            arhitectura modernă, creând structuri spectaculoase și eficiente în întreaga lume.
+          </p>
+        </motion.div>
 
-      {/* Why Architects Choose These Surfaces */}
-      <motion.section
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6 }}
-        viewport={{ once: true }}
-        className="mb-16"
-      >
-        <div className="bg-white rounded-2xl shadow-lg p-8 md:p-12">
-          <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">
-            De ce Aleg Arhitecții Aceste Suprafețe?
+        {/* Structural Advantages */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.2 }}
+          className="bg-white rounded-2xl shadow-xl p-8 mb-12"
+        >
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">
+            Avantajele Arhitecturale ale Cuadricelor Dublu Riglate
           </h2>
           
-          <div className="grid md:grid-cols-3 gap-8">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-              viewport={{ once: true }}
-              className="text-center"
-            >
-              <div className="w-20 h-20 bg-gradient-to-br from-green-500 to-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
-                <HiOutlineOfficeBuilding className="w-10 h-10 text-white" />
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-6">
+              <div className="w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center mb-4">
+                <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">Eficiență Structurală</h3>
-              <p className="text-gray-700 leading-relaxed">
-                Distribuția optimă a forțelor prin generatoarele rectilinii permite construirea 
-                de structuri rezistente cu materiale minime.
+              <h3 className="text-lg font-semibold text-blue-900 mb-3">
+                Eficiență Structurală
+              </h3>
+              <p className="text-blue-800 text-sm leading-relaxed">
+                Distribuția optimă a forțelor prin generatoarele rectilinii oferă 
+                rezistență superioară cu material minim.
               </p>
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-              viewport={{ once: true }}
-              className="text-center"
-            >
-              <div className="w-20 h-20 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
-                <HiOutlineLightBulb className="w-10 h-10 text-white" />
-              </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">Inovație Estetică</h3>
-              <p className="text-gray-700 leading-relaxed">
-                Forme geometrice elegante care creează efecte vizuale spectaculoase 
-                și integrare armonioasă cu peisajul.
-              </p>
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.3 }}
-              viewport={{ once: true }}
-              className="text-center"
-            >
-              <div className="w-20 h-20 bg-gradient-to-br from-purple-500 to-purple-600 rounded-full flex items-center justify-center mx-auto mb-6">
-                <HiOutlineCog className="w-10 h-10 text-white" />
-              </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">Fezabilitate Constructivă</h3>
-              <p className="text-gray-700 leading-relaxed">
-                Construcție cu grinzi drepte standard, reducând complexitatea 
-                și costurile de execuție.
-              </p>
-            </motion.div>
-          </div>
-        </div>
-      </motion.section>
-
-      {/* Structural Advantages */}
-      <motion.section
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6 }}
-        viewport={{ once: true }}
-        className="mb-16"
-      >
-        <div className="bg-gradient-to-r from-green-600 to-blue-600 rounded-2xl shadow-lg p-8 md:p-12 text-white">
-          <h2 className="text-3xl font-bold mb-8 text-center">Avantaje Structurale</h2>
-          
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div className="space-y-6">
-              <div>
-                <h3 className="text-2xl font-semibold mb-4">Distribuția Forțelor</h3>
-                <p className="text-green-100 leading-relaxed mb-4">
-                  Suprafețele dublu riglate permit distribuția uniformă a încărcărilor prin 
-                  intermediul generatoarelor rectilinii, creând structuri eficiente.
-                </p>
-                <ul className="space-y-2 text-green-100">
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-green-300 rounded-full mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Forțele se transmit prin drepte, nu prin curbe complexe</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-green-300 rounded-full mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Reducerea tensiunilor concentrate în puncte critice</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-green-300 rounded-full mt-2 mr-3 flex-shrink-0"></span>
-                    <span>Capacitate de susținere a încărcărilor mari</span>
-                  </li>
-                </ul>
-              </div>
-
             </div>
 
-            <div className="space-y-6">
-              <div className="bg-white/10 rounded-xl p-6">
-                <h4 className="text-xl font-semibold mb-4">Avantaje Structurale</h4>
-                <ul className="space-y-2 text-green-100 text-sm">
-                  <li>• Distribuție uniformă a încărcărilor</li>
-                  <li>• Construcție cu elemente standard</li>
-                  <li>• Rezistență structurală îmbunătățită</li>
-                  <li>• Forme geometrice stabile</li>
-                </ul>
+            <div className="bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-6">
+              <div className="w-12 h-12 bg-green-600 rounded-lg flex items-center justify-center mb-4">
+                <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1" />
+                </svg>
               </div>
+              <h3 className="text-lg font-semibold text-green-900 mb-3">
+                Economie Constructivă
+              </h3>
+              <p className="text-green-800 text-sm leading-relaxed">
+                Folosirea elementelor prefabricate standard reduce costurile 
+                și simplifică procesele de construcție.
+              </p>
+            </div>
 
-              <div className="bg-white/10 rounded-xl p-6">
-                <h4 className="text-xl font-semibold mb-4">Beneficii Inginerești</h4>
-                <ul className="space-y-2 text-green-100 text-sm">
-                  <li>• Reducerea vibrațiilor structurale</li>
-                  <li>• Rezistență îmbunătățită la vânt</li>
-                  <li>• Stabilitate seismică superioară</li>
-                  <li>• Durabilitate pe termen lung</li>
-                </ul>
+            <div className="bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl p-6">
+              <div className="w-12 h-12 bg-purple-600 rounded-lg flex items-center justify-center mb-4">
+                <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                </svg>
               </div>
+              <h3 className="text-lg font-semibold text-purple-900 mb-3">
+                Expresie Estetică
+              </h3>
+              <p className="text-purple-800 text-sm leading-relaxed">
+                Forme organice și dinamice care se integrează armonios 
+                în peisaj și inspiră prin frumusețea lor.
+              </p>
+            </div>
+
+            <div className="bg-gradient-to-br from-orange-50 to-orange-100 rounded-xl p-6">
+              <div className="w-12 h-12 bg-orange-600 rounded-lg flex items-center justify-center mb-4">
+                <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-4m-5 0H9m0 0H5m0 0h2M7 3h10M9 10h6" />
+                </svg>
+              </div>
+              <h3 className="text-lg font-semibold text-orange-900 mb-3">
+                Funcționalitate
+              </h3>
+              <p className="text-orange-800 text-sm leading-relaxed">
+                Crearea de spații vaste fără suport intermediar, 
+                ideale pentru săli de spectacole și centre sportive.
+              </p>
             </div>
           </div>
-        </div>
-      </motion.section>
+        </motion.div>
 
-      {/* Construction Feasibility */}
-      <motion.section
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6 }}
-        viewport={{ once: true }}
-        className="mb-16"
-      >
-        <h2 className="text-3xl font-bold text-gray-900 text-center mb-12">
-          Fezabilitatea Construcției cu Grinzi Drepte
-        </h2>
-
-        <div className="grid lg:grid-cols-2 gap-12">
-          {/* Hyperboloid Construction */}
-          <motion.div
-            initial={{ opacity: 0, x: -20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
-            className="bg-white rounded-2xl shadow-lg p-8"
-          >
-            <h3 className="text-2xl font-bold text-gray-900 mb-6">
-              Construcția Hiperboloidului
-            </h3>
-            
-            <div className="mb-6">
-              <HyperboloidViewer showRulings={true} animate={false} />
-            </div>
-
-            <div className="space-y-4">
-              <div className="bg-blue-50 border-l-4 border-blue-500 p-4 rounded-r-lg">
-                <h4 className="font-semibold text-blue-900 mb-2">Principiul Constructiv</h4>
-                <p className="text-blue-800 text-sm">
-                  Fiecare generatoare rectilinie poate fi realizată cu o grindă dreaptă standard, 
-                  iar intersecția lor creează forma hiperboloidală finală.
-                </p>
-              </div>
-
-              <div className="space-y-3">
-                <h4 className="font-semibold text-gray-900">Avantaje Constructive:</h4>
-                <ul className="space-y-2 text-gray-700 text-sm">
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-blue-500 rounded-full mt-1.5 mr-3 flex-shrink-0"></span>
-                    <span>Utilizarea grinzilor prefabricate standard</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-blue-500 rounded-full mt-1.5 mr-3 flex-shrink-0"></span>
-                    <span>Reducerea timpului de execuție</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-blue-500 rounded-full mt-1.5 mr-3 flex-shrink-0"></span>
-                    <span>Control precis al geometriei finale</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-blue-500 rounded-full mt-1.5 mr-3 flex-shrink-0"></span>
-                    <span>Costuri reduse de producție</span>
-                  </li>
-                </ul>
-              </div>
-
-              <div className="bg-gray-50 p-4 rounded-lg">
-                <p className="text-sm text-gray-600">
-                  <strong>Exemplu practic:</strong> Turnul Portului Kobe are o structură 
-                  hiperboloidală de 108 metri înălțime, fiind înconjurat de 32 de elemente 
-                  din oțel roșu care simbolizează primirea navelor la mal.
-                </p>
-              </div>
-            </div>
-          </motion.div>
-
-          {/* Paraboloid Construction */}
-          <motion.div
-            initial={{ opacity: 0, x: 20 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.6 }}
-            viewport={{ once: true }}
-            className="bg-white rounded-2xl shadow-lg p-8"
-          >
-            <h3 className="text-2xl font-bold text-gray-900 mb-6">
-              Construcția Paraboloidului Hiperbolic
-            </h3>
-            
-            <div className="mb-6">
-              <ParaboloidViewer showRulings={true} animate={false} />
-            </div>
-
-            <div className="space-y-4">
-              <div className="bg-purple-50 border-l-4 border-purple-500 p-4 rounded-r-lg">
-                <h4 className="font-semibold text-purple-900 mb-2">Principiul Constructiv</h4>
-                <p className="text-purple-800 text-sm">
-                  Două familii de grinzi drepte se intersectează pentru a forma suprafața 
-                  în formă de &ldquo;șa de cal&rdquo;, ideală pentru acoperișuri.
-                </p>
-              </div>
-
-              <div className="space-y-3">
-                <h4 className="font-semibold text-gray-900">Avantaje pentru Acoperișuri:</h4>
-                <ul className="space-y-2 text-gray-700 text-sm">
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-purple-500 rounded-full mt-1.5 mr-3 flex-shrink-0"></span>
-                    <span>Drenaj natural al apei de ploaie</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-purple-500 rounded-full mt-1.5 mr-3 flex-shrink-0"></span>
-                    <span>Rezistență excelentă la vânt</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-purple-500 rounded-full mt-1.5 mr-3 flex-shrink-0"></span>
-                    <span>Spații interioare fără stâlpi intermediari</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-purple-500 rounded-full mt-1.5 mr-3 flex-shrink-0"></span>
-                    <span>Efecte acustice naturale</span>
-                  </li>
-                </ul>
-              </div>
-
-              <div className="bg-gray-50 p-4 rounded-lg">
-                <p className="text-sm text-gray-600">
-                  <strong>Exemplu practic:</strong> Gara din Predeal folosește un paraboloid hiperbolic 
-                  asimetric care acoperă un plan romboidal, demonstrând versatilitatea acestei forme 
-                  geometrice în arhitectură.
-                </p>
-              </div>
-            </div>
-          </motion.div>
-        </div>
-      </motion.section>
-
-      {/* Aesthetic Appeal */}
-      <motion.section
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6 }}
-        viewport={{ once: true }}
-        className="mb-16"
-      >
-        <div className="bg-gradient-to-br from-orange-50 to-pink-50 rounded-2xl p-8 md:p-12">
-          <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">
-            Frumusețea Estetică și Impactul Visual
+        {/* Pioneers Section */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          viewport={{ once: true }}
+          className="bg-white rounded-2xl shadow-xl p-8 mb-12"
+        >
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">
+            Arhitecți și Ingineri Vizionari
           </h2>
 
-          <div className="grid lg:grid-cols-3 gap-8">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.1 }}
-              viewport={{ once: true }}
-              className="text-center"
-            >
-              <div className="w-16 h-16 bg-gradient-to-br from-orange-400 to-orange-500 rounded-full flex items-center justify-center mx-auto mb-6">
-                <HiOutlineSun className="w-8 h-8 text-white" />
+          <div className="grid md:grid-cols-2 gap-8">
+            {/* Antoni Gaudí */}
+            <div className="space-y-6">
+              <div className="flex items-center space-x-4">
+                <div className="w-16 h-16 bg-gradient-to-br from-yellow-400 to-orange-500 rounded-full flex items-center justify-center">
+                  <span className="text-white font-bold text-xl">AG</span>
+                </div>
+                <div>
+                  <h3 className="text-xl font-bold text-gray-900">Antoni Gaudí</h3>
+                  <p className="text-gray-600">1852-1926 • Barcelona, Spania</p>
+                </div>
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">Efecte de Lumină și Umbră</h3>
+              
               <p className="text-gray-700 leading-relaxed">
-                Suprafețele curbate creează jocuri dinamice de lumină și umbră care se schimbă 
-                pe parcursul zilei, oferind experiențe vizuale unice.
+                Arhitectul catalan este recunoscut pentru explorarea profundă a geometriei și a formelor 
+                naturale în arhitectură. Gaudí a înțeles intuitiv și a aplicat principiile suprafețelor 
+                riglate pentru a crea structuri stabile, eficiente și de o frumusețe organică.
               </p>
-            </motion.div>
 
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.2 }}
-              viewport={{ once: true }}
-              className="text-center"
-            >
-              <div className="w-16 h-16 bg-gradient-to-br from-pink-400 to-pink-500 rounded-full flex items-center justify-center mx-auto mb-6">
-                <HiOutlineHeart className="w-8 h-8 text-white" />
+              <div className="bg-yellow-50 rounded-xl p-6">
+                <h4 className="font-semibold text-yellow-900 mb-3">Contribuții Majore</h4>
+                <ul className="space-y-2 text-yellow-800 text-sm">
+                  <li>• Utilizarea hiperboloizilor în Sagrada Família</li>
+                  <li>• Dezvoltarea sistemului de calculare cu modele de sfoară</li>
+                  <li>• Integrarea simbolismului religios în geometrie</li>
+                  <li>• Eliminarea necesității contraforturilor clasice</li>
+                </ul>
               </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">Integrare cu Peisajul</h3>
-              <p className="text-gray-700 leading-relaxed">
-                Formele organice ale suprafețelor cuadrice se integrează natural cu mediul înconjurător, 
-                creând o armonie între arhitectură și natură.
-              </p>
-            </motion.div>
-
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.3 }}
-              viewport={{ once: true }}
-              className="text-center"
-            >
-              <div className="w-16 h-16 bg-gradient-to-br from-purple-400 to-purple-500 rounded-full flex items-center justify-center mx-auto mb-6">
-                <HiOutlineEye className="w-8 h-8 text-white" />
-              </div>
-              <h3 className="text-xl font-bold text-gray-900 mb-4">Impact Vizual Modern</h3>
-              <p className="text-gray-700 leading-relaxed">
-                Designul contemporani și formele geometrice sofisticate creează repere arhitecturale 
-                distinctive care definesc identitatea urbană.
-              </p>
-            </motion.div>
-          </div>
-
-          <div className="mt-12 grid md:grid-cols-2 gap-8">
-            <div className="bg-white rounded-xl p-6 shadow-sm">
-              <h4 className="text-lg font-semibold text-gray-900 mb-4">Proprietăți Optice</h4>
-              <ul className="space-y-2 text-gray-700 text-sm">
-                <li>• Reflexia controlată a luminii naturale</li>
-                <li>• Reducerea încălzirii solare excesive</li>
-                <li>• Crearea de spații luminoase fără orbire</li>
-                <li>• Efecte vizuale spectaculoase la apus și răsărit</li>
-              </ul>
             </div>
 
-            <div className="bg-white rounded-xl p-6 shadow-sm">
-              <h4 className="text-lg font-semibold text-gray-900 mb-4">Beneficii Psihologice</h4>
-              <ul className="space-y-2 text-gray-700 text-sm">
-                <li>• Senzația de spațiu deschis și libertate</li>
-                <li>• Reducerea stresului prin forme organice</li>
-                <li>• Stimularea creativității și inspirației</li>
-                <li>• Conexiune vizuală cu natura și cerul</li>
-              </ul>
+            {/* Félix Candela */}
+            <div className="space-y-6">
+              <div className="flex items-center space-x-4">
+                <div className="w-16 h-16 bg-gradient-to-br from-blue-400 to-purple-500 rounded-full flex items-center justify-center">
+                  <span className="text-white font-bold text-xl">FC</span>
+                </div>
+                <div>
+                  <h3 className="text-xl font-bold text-gray-900">Félix Candela</h3>
+                  <p className="text-gray-600">1910-1997 • Spania-Mexic</p>
+                </div>
+              </div>
+              
+              <p className="text-gray-700 leading-relaxed">
+                Arhitect și inginer spaniol-mexican, Candela a fost un pionier în proiectarea și 
+                construcția structurilor subțiri de beton armat ("cascarones"), multe dintre ele 
+                bazate pe forma paraboloidului hiperbolic.
+              </p>
+
+              <div className="bg-blue-50 rounded-xl p-6">
+                <h4 className="font-semibold text-blue-900 mb-3">Realizări Emblematice</h4>
+                <ul className="space-y-2 text-blue-800 text-sm">
+                  <li>• Restaurantul Los Manantiales, Xochimilco</li>
+                  <li>• Pânze subțiri de beton de doar 2-4 cm grosime</li>
+                  <li>• Peste 800 de structuri de tip "cascaron"</li>
+                  <li>• Teoretician al geometriei structurale</li>
+                </ul>
+              </div>
             </div>
           </div>
-        </div>
-      </motion.section>
+        </motion.div>
 
-      {/* Engineering Benefits */}
-      <motion.section
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6 }}
-        viewport={{ once: true }}
-        className="mb-16"
-      >
-        <div className="bg-white rounded-2xl shadow-lg p-8 md:p-12">
-          <h2 className="text-3xl font-bold text-gray-900 mb-8 text-center">
-            Beneficii Inginerești Detaliate
+        {/* Romanian Context */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          viewport={{ once: true }}
+          className="bg-white rounded-2xl shadow-xl p-8 mb-12"
+        >
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">
+            Contextul Românesc - Experimentele din Anii '60-'70
           </h2>
 
-          <div className="grid lg:grid-cols-2 gap-12">
-            <div className="space-y-6">
-              <div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-4">Distribuția Încărcărilor</h3>
-                <p className="text-gray-700 leading-relaxed mb-4">
-                  Suprafețele dublu riglate permit o distribuție uniformă a încărcărilor, 
-                  eliminând punctele de concentrare a tensiunilor.
-                </p>
+          <div className="space-y-6">
+            <p className="text-lg text-gray-700 leading-relaxed">
+              În anii '60 și '70, arhitecții și inginerii români au participat la tendințele 
+              internaționale de explorare a noilor forme structurale, în special a pânzelor 
+              subțiri de beton. Aceste eforturi au fost adesea susținute de instituții de 
+              învățământ și cercetare tehnică din țară.
+            </p>
+
+            <div className="bg-gradient-to-r from-red-50 to-yellow-50 rounded-xl p-6">
+              <h3 className="text-xl font-semibold text-gray-900 mb-4">
+                Gara din Predeal - Studiu de Caz
+              </h3>
+              
+              <div className="grid md:grid-cols-2 gap-6">
+                <div>
+                  <h4 className="font-semibold text-red-900 mb-3">Echipa de Proiectare</h4>
+                  <ul className="space-y-2 text-gray-700 text-sm">
+                    <li><strong>Arhitecți:</strong> Irina Rosetti, Ilie Dumitrescu</li>
+                    <li><strong>Ingineri:</strong> Mircea Mihăilescu, Ildikó Bucur Horváth</li>
+                    <li><strong>Perioada:</strong> Studii începute toamna 1966, inaugurare 1968</li>
+                    <li><strong>Context:</strong> Experimentare cu pânze subțiri de beton</li>
+                  </ul>
+                </div>
                 
-                <div className="bg-blue-50 p-4 rounded-lg">
-                  <h4 className="font-semibold text-blue-900 mb-2">Principiul Fizic</h4>
-                  <p className="text-blue-800 text-sm">
-                    Forțele se transmit prin generatoarele rectilinii către punctele de sprijin, 
-                    creând un sistem structural eficient.
-                  </p>
+                <div>
+                  <h4 className="font-semibold text-yellow-900 mb-3">Caracteristici Tehnice</h4>
+                  <ul className="space-y-2 text-gray-700 text-sm">
+                    <li><strong>Formă:</strong> Paraboloid hiperbolic asimetric</li>
+                    <li><strong>Material:</strong> Învelitoare subțire de beton</li>
+                    <li><strong>Plan:</strong> Romboidal</li>
+                    <li><strong>Altitudine:</strong> 1.032 m (cel mai înalt punct CFR)</li>
+                  </ul>
                 </div>
               </div>
 
-              <div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-4">Optimizarea Structurală</h3>
-                <p className="text-gray-700 leading-relaxed mb-4">
-                  Suprafețele dublu riglate oferă posibilități de optimizare structurală prin 
-                  natura lor geometrică, permițând construcția eficientă a formelor complexe.
-                </p>
-                
-                <div className="bg-green-50 p-4 rounded-lg">
-                  <h4 className="font-semibold text-green-900 mb-2">Avantaje Generale</h4>
-                  <p className="text-green-800 text-sm">
-                    Utilizarea grinzilor drepte pentru crearea suprafețelor curbe reduce 
-                    complexitatea constructivă și facilitează procesul de fabricație.
-                  </p>
-                </div>
-              </div>
-            </div>
-
-            <div className="space-y-6">
-              <div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-4">Rezistența Structurală</h3>
-                <ul className="space-y-3 text-gray-700">
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-green-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
-                    <span><strong>Rezistența la vânt:</strong> Forma aerodinamică reduce presiunea vântului</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-green-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
-                    <span><strong>Stabilitatea seismică:</strong> Distribuția forțelor îmbunătățește comportamentul la cutremur</span>
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-green-500 rounded-full mt-2 mr-3 flex-shrink-0"></span>
-                    <span><strong>Durabilitatea:</strong> Reducerea punctelor de uzură și deteriorare</span>
-                  </li>
-                </ul>
-              </div>
-
-              <div className="bg-gradient-to-r from-green-100 to-blue-100 p-6 rounded-xl">
-                <h4 className="font-semibold text-gray-900 mb-3">Studiu de Caz: Eficiența Structurală</h4>
+              <div className="mt-6 p-4 bg-white/60 rounded-lg">
                 <p className="text-gray-700 text-sm leading-relaxed">
-                  Forma hiperboloidală a Turnului Portului Kobe demonstrează cum structurile dublu riglate 
-                  permit construirea la înălțimi mari cu eficiență maximă de material, combinând stabilitatea 
-                  structurală cu estetica modernă.
+                  <strong>Context internațional:</strong> Proiectul se înscrie în tendința globală 
+                  promovată prin IASS (International Association for Shell and Spatial Structures), 
+                  alături de proiecte similare precum Gara Ochota din Varșovia sau pavilionul 
+                  izvorului 24 din Olănești.
                 </p>
               </div>
             </div>
           </div>
-        </div>
-      </motion.section>
+        </motion.div>
 
-      {/* Call to Action */}
-      <motion.section
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.6 }}
-        viewport={{ once: true }}
-        className="text-center"
-      >
-        <div className="bg-gradient-to-r from-green-600 to-blue-600 rounded-2xl shadow-lg p-8 md:p-12 text-white">
-          <h2 className="text-3xl font-bold mb-6">
-            Explorează Aplicațiile Practice
+        {/* Modern Applications */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          viewport={{ once: true }}
+          className="bg-white rounded-2xl shadow-xl p-8 mb-12"
+        >
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">
+            Tehnologii Moderne de Proiectare și Construcție
           </h2>
-          <p className="text-xl mb-8 text-green-100 max-w-3xl mx-auto">
-            Descoperă cum aceste principii matematice și arhitecturale se materializează 
-            în construcții reale din întreaga lume.
+
+          <p className="text-lg text-gray-700 mb-8 leading-relaxed">
+            Dezvoltarea tehnologiilor moderne a facilitat și a extins aplicarea cuadricelor 
+            dublu riglate și a altor forme geometrice complexe în arhitectura contemporană.
+          </p>
+
+          <div className="grid md:grid-cols-2 gap-8">
+            <div className="space-y-6">
+              <div className="bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-6">
+                <h3 className="text-lg font-semibold text-blue-900 mb-3">
+                  Proiectare Parametrică și BIM
+                </h3>
+                <p className="text-blue-800 text-sm leading-relaxed">
+                  Permit arhitecților și inginerilor să exploreze, să analizeze și să optimizeze 
+                  geometrii complexe cu o precizie și o flexibilitate fără precedent.
+                </p>
+              </div>
+
+              <div className="bg-gradient-to-br from-green-50 to-green-100 rounded-xl p-6">
+                <h3 className="text-lg font-semibold text-green-900 mb-3">
+                  Fabricația Digitală
+                </h3>
+                <p className="text-green-800 text-sm leading-relaxed">
+                  CNC, tăierea cu laser și imprimarea 3D facilitează producția exactă a 
+                  componentelor structurale și a cofrajelor complexe.
+                </p>
+              </div>
+            </div>
+
+            <div className="space-y-6">
+              <div className="bg-gradient-to-br from-purple-50 to-purple-100 rounded-xl p-6">
+                <h3 className="text-lg font-semibold text-purple-900 mb-3">
+                  Materiale Avansate
+                </h3>
+                <p className="text-purple-800 text-sm leading-relaxed">
+                  Betonul de înaltă performanță, materialele compozite și aliajele ușoare 
+                  permit realizarea unor forme și mai îndrăznețe și eficiente.
+                </p>
+              </div>
+
+              <div className="bg-gradient-to-br from-orange-50 to-orange-100 rounded-xl p-6">
+                <h3 className="text-lg font-semibold text-orange-900 mb-3">
+                  Analiza Structurală Avansată (FEA)
+                </h3>
+                <p className="text-orange-800 text-sm leading-relaxed">
+                  Permite simularea detaliată a comportamentului structural, asigurând 
+                  siguranța și optimizarea designului.
+                </p>
+              </div>
+            </div>
+          </div>
+        </motion.div>
+
+        {/* Sustainability */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          viewport={{ once: true }}
+          className="bg-white rounded-2xl shadow-xl p-8 mb-12"
+        >
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">
+            Sustenabilitatea și Eficiența Energetică
+          </h2>
+
+          <div className="grid md:grid-cols-4 gap-6">
+            <div className="text-center">
+              <div className="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                </svg>
+              </div>
+              <h3 className="font-semibold text-gray-900 mb-2">Reducerea Materialului</h3>
+              <p className="text-gray-600 text-sm">
+                Optimizarea structurală prin geometrii eficiente reduce consumul de material
+              </p>
+            </div>
+
+            <div className="text-center">
+              <div className="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+              </div>
+              <h3 className="font-semibold text-gray-900 mb-2">Eficiență Termică</h3>
+              <p className="text-gray-600 text-sm">
+                Formele aerodinamice îmbunătățesc performanța termică a clădirilor
+              </p>
+            </div>
+
+            <div className="text-center">
+              <div className="w-16 h-16 bg-yellow-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+                </svg>
+              </div>
+              <h3 className="font-semibold text-gray-900 mb-2">Lumină Naturală</h3>
+              <p className="text-gray-600 text-sm">
+                Eliminarea suporturilor intermediare maximizează penetrarea luminii naturale
+              </p>
+            </div>
+
+            <div className="text-center">
+              <div className="w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                <svg className="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <h3 className="font-semibold text-gray-900 mb-2">Durabilitate</h3>
+              <p className="text-gray-600 text-sm">
+                Structurile optimizate geometric oferă durabilitate superioară în timp
+              </p>
+            </div>
+          </div>
+        </motion.div>
+
+        {/* Call to Action */}
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          viewport={{ once: true }}
+          className="bg-gradient-to-r from-orange-600 to-red-600 rounded-2xl shadow-xl p-8 text-white text-center"
+        >
+          <h2 className="text-3xl font-bold mb-6">
+            Explorează Aplicațiile în Practică
+          </h2>
+          <p className="text-xl mb-8 text-orange-100 max-w-3xl mx-auto leading-relaxed">
+            Descoperă cum principiile matematice se transformă în realizări arhitecturale 
+            spectaculoase prin studiile noastre de caz detaliate.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               href="/studii-de-caz"
-              className="inline-flex items-center justify-center px-8 py-4 bg-white text-green-600 font-semibold rounded-lg hover:bg-gray-100 transition-colors duration-200"
+              className="inline-flex items-center justify-center px-8 py-4 bg-white text-orange-600 font-semibold rounded-lg hover:bg-orange-50 transition-colors duration-200"
             >
-              Vezi Studii de Caz
-              <HiOutlineArrowRight className="ml-2 w-5 h-5" />
+              <span>Vezi Studii de Caz</span>
+              <svg className="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+              </svg>
             </Link>
             <Link
               href="/matematica"
-              className="inline-flex items-center justify-center px-8 py-4 border-2 border-white text-white font-semibold rounded-lg hover:bg-white hover:text-green-600 transition-colors duration-200"
+              className="inline-flex items-center justify-center px-8 py-4 border-2 border-white text-white font-semibold rounded-lg hover:bg-white hover:text-orange-600 transition-colors duration-200"
             >
               Înțelege Matematica
             </Link>
           </div>
-        </div>
-      </motion.section>
+        </motion.div>
+      </div>
     </div>
   )
 } 
