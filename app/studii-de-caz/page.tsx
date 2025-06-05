@@ -23,7 +23,7 @@ const caseStudies = [
 		surface: 'Hiperboloid cu o Pânză',
 		architects: 'Antoni Gaudí',
 		year: '1882-prezent',
-		image: 'https://scontent.fotp3-2.fna.fbcdn.net/v/t39.30808-6/464205706_8524323644270837_2799050103947382528_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=0b6b33&_nc_ohc=jzKRn7THJb4Q7kNvwG6VdWw&_nc_oc=Adm4j5vbxw0S-W6MWYMirzHZDNBa0wXv0up1HRtuBCnfclShuTmqpzKXcCFDZpgY4tz8jND8mnAzftbR3w9SdY6q&_nc_zt=23&_nc_ht=scontent.fotp3-2.fna&_nc_gid=DPx6H74OMq3nqrq09i3mww&oh=00_AfK2vOtsiWkppIzsfEbYrMY3R0YzIWlx2bGX2XXHjOEn_Q&oe=683CF126',
+		image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/%CE%A3%CE%B1%CE%B3%CF%81%CE%AC%CE%B4%CE%B1_%CE%A6%CE%B1%CE%BC%CE%AF%CE%BB%CE%B9%CE%B1_2941.jpg/1200px-%CE%A3%CE%B1%CE%B3%CF%81%CE%AC%CE%B4%CE%B1_%CE%A6%CE%B1%CE%BC%CE%AF%CE%BB%CE%B9%CE%B1_2941.jpg',
 		href: '/studii-de-caz/sagrada-familia'
 	},
 	{
