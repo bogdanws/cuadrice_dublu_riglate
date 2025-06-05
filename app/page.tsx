@@ -303,6 +303,20 @@ export default function HomePage() {
           </motion.div>
         </div>
       </section>
+
+      {/* Credits */}
+      <footer className="py-8 bg-gray-50">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center">
+            <p className="text-sm text-gray-500">
+              Proiect realizat de{' '}
+              <span className="font-medium text-gray-600">
+                Andreiana Bogdan Mihail, Ghiță Vlăduț și Scânteie Alexandru Ioan
+              </span>
+            </p>
+          </div>
+        </div>
+      </footer>
     </div>
   )
 }
