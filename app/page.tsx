@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { motion } from 'framer-motion'
 import EquationDisplay from './components/EquationDisplay'
 import { HiOutlineArrowRight, HiOutlineChevronRight } from 'react-icons/hi'
+import { FaGithub } from 'react-icons/fa'
 
 // Lazy load the 3D component for better performance
 const HyperboloidViewer = dynamic(
@@ -304,16 +305,19 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Credits */}
+      {/* Footer */}
       <footer className="py-8 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <p className="text-sm text-gray-500">
-              Proiect realizat de{' '}
-              <span className="font-medium text-gray-600">
-                Andreiana Bogdan Mihail, Ghiță Vlăduț și Scânteie Alexandru Ioan
-              </span>
-            </p>
+            <a
+              href="https://github.com/bogdanws/cuadrice_dublu_riglate"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center text-sm text-gray-500 hover:text-gray-700 transition-colors duration-200"
+            >
+              <FaGithub className="w-5 h-5 mr-2" />
+              Vezi codul sursă pe GitHub
+            </a>
           </div>
         </div>
       </footer>
